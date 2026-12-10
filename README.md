@@ -99,3 +99,30 @@ Verification:
 - Preserves compatibility with existing API endpoints.
 - Verified that all 34 original tests still pass.
 - Incremented the MINOR version from v1.0.1 to v1.1.0.
+
+### Task 4 - Unit Tests
+
+Created test/test_improvements.py to expand automated testing.
+
+Added 12 new tests covering:
+
+- Application health check endpoint.
+- Bug-type Pokemon endpoint.
+- Consistency between Bug endpoint and type filtering.
+- Case-insensitive Pokemon name lookup.
+- Case-insensitive secondary type filtering.
+- Total statistics helper function.
+- Pokemon ID lookup helper function.
+- Parameterized tests using pytest.
+
+Verification:
+
+- Original baseline: 32 passed, 2 failed.
+- After bug fixes: 34 passed, 0 failed.
+- Expanded test suite: 46 passed, 0 failed.
+- Preserved all original tests.
+
+Run the complete test suite:
+
+    python -m pytest -v
+
