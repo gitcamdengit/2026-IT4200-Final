@@ -143,3 +143,23 @@ Workflow: .github/workflows/python-ci.yml
 - Fails the workflow if any test fails.
 - Uses read-only repository permissions.
 
+
+### Task 6 - Update GitHub Workflow
+
+Enhanced the existing Python CI workflow with:
+
+- Python 3.13 and 3.14 test matrix.
+- Pip dependency caching.
+- Python syntax validation using compileall.
+- Dependency compatibility validation using pip check.
+- Automated semantic version calculation and Git tagging.
+- Manual selection of PATCH, MINOR, or MAJOR releases.
+- Release job requires successful completion of all test jobs.
+- Release concurrency control.
+- Write permissions restricted to the release job.
+- Pull requests cannot trigger release tagging.
+
+To create an automated release, open GitHub Actions,
+select Python CI, choose Run workflow, and select the
+desired semantic version increment.
+
