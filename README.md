@@ -193,3 +193,33 @@ Verify the application:
 Successfully built the Docker image and verified both
 endpoints from a running container.
 
+
+### Task 8 - Terraform
+
+Implemented Infrastructure as Code using Terraform.
+
+Configuration files:
+
+- terraform/main.tf
+- terraform/variables.tf
+- terraform/outputs.tf
+- terraform/.terraform.lock.hcl
+
+Features:
+
+- Configured the kreuzwerker Docker provider.
+- Referenced the locally built Pokemon API Docker image.
+- Defined configurable application container resources.
+- Implemented input variables and instance count validation.
+- Configured restart policies and port mappings.
+- Created outputs for application URLs and container names.
+- Excluded Terraform state and provider binaries from Git.
+- Committed the provider dependency lock file.
+
+Verification:
+
+- terraform fmt completed successfully.
+- terraform init completed successfully.
+- terraform validate completed successfully.
+- terraform plan confirmed one application container to create.
+
