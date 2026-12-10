@@ -41,3 +41,11 @@ pytest
 | GET | `/random` | A random Pokemon |
 | GET | `/battle?first=<id>&second=<id>` | Compare two Pokemon by stat total |
 | POST | `/pokemon` | Add a Pokemon |
+
+## Final Exam Improvements
+
+### Environment Setup
+
+- Configured the fork and upstream Git remotes.
+- Created a Python virtual environment.
+- Installed the application dependencies.
