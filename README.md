@@ -126,3 +126,20 @@ Run the complete test suite:
 
     python -m pytest -v
 
+
+### Task 5 - GitHub Workflow
+
+Implemented continuous integration using GitHub Actions.
+
+Workflow: .github/workflows/python-ci.yml
+
+- Automatically runs on pushes to main.
+- Automatically runs on pull requests targeting main.
+- Supports manual workflow execution.
+- Uses an Ubuntu GitHub-hosted runner.
+- Configures Python 3.14.
+- Installs application dependencies.
+- Executes the complete pytest test suite.
+- Fails the workflow if any test fails.
+- Uses read-only repository permissions.
+
