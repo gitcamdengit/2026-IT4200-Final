@@ -163,3 +163,33 @@ To create an automated release, open GitHub Actions,
 select Python CI, choose Run workflow, and select the
 desired semantic version increment.
 
+
+### Task 7 - Dockerfile
+
+Containerized the Pokemon API using Docker.
+
+- Created a Dockerfile using python:3.14-slim.
+- Installed application dependencies.
+- Configured the application working directory.
+- Configured a non-root container user.
+- Exposed application port 8000.
+- Added a Docker HEALTHCHECK using GET /status.
+- Created .dockerignore to exclude unnecessary files.
+- Configured Flask to run without debug mode.
+
+Build the Docker image:
+
+    docker build -t pokemon-api:1.1.0 .
+
+Run the application:
+
+    docker run -d --name pokemon-api -p 8000:8000 pokemon-api:1.1.0
+
+Verify the application:
+
+    curl http://localhost:8000/status
+    curl http://localhost:8000/pokemon/25
+
+Successfully built the Docker image and verified both
+endpoints from a running container.
+
