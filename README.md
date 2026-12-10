@@ -74,3 +74,17 @@ Implemented semantic versioning using MAJOR.MINOR.PATCH.
 - MAJOR: Breaking changes.
 - MINOR: Backward-compatible features.
 - PATCH: Backward-compatible bug fixes.
+
+#### v1.0.1 - Patch Release
+
+Fixed three backward-compatible application defects:
+
+- Pokemon type filtering now checks primary and secondary types.
+- Pokemon name lookup is now case-insensitive.
+- Fixed the Bug endpoint referencing an incorrect dictionary key.
+
+Verification:
+
+- All 34 original unit tests passed.
+- The Bug endpoint returned HTTP 200 and eight Pokemon.
+- Incremented the PATCH version from v1.0.0 to v1.0.1.
