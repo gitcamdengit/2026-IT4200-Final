@@ -246,3 +246,44 @@ Verification:
 
 Deployment evidence: evidence/task9-deployment.txt
 
+
+### Task 10 - Terraform Run Two Apps
+
+Scaled the Terraform-managed Pokemon API deployment
+from one application instance to two.
+
+- Configured instance_count = 2 in terraform/terraform.tfvars.
+- Used Terraform count to provision multiple containers.
+- Preserved the existing application instance.
+- Created a second independent application container.
+- Assigned unique host ports to prevent conflicts.
+- Verified both containers were running simultaneously.
+- Successfully tested health and Pokemon endpoints on both.
+
+Application instances:
+
+| Container | Application URL |
+|---|---|
+| pokemon-terraform-1 | http://localhost:8001 |
+| pokemon-terraform-2 | http://localhost:8002 |
+
+Deployment evidence: evidence/task10-deployment.txt
+
+Reproduce the deployment:
+
+    docker build -t pokemon-api:1.1.0 .
+    terraform -chdir=terraform init
+    terraform -chdir=terraform apply -auto-approve
+
+On Docker Desktop, if needed, configure the Docker endpoint:
+
+    export DOCKER_HOST="$(docker context inspect --format '{{.Endpoints.docker.Host}}')"
+
+Scale back to one instance:
+
+    terraform -chdir=terraform apply -var="instance_count=1"
+
+Remove the infrastructure:
+
+    terraform -chdir=terraform destroy
+
