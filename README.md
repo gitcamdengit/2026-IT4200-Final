@@ -88,3 +88,14 @@ Verification:
 - All 34 original unit tests passed.
 - The Bug endpoint returned HTTP 200 and eight Pokemon.
 - Incremented the PATCH version from v1.0.0 to v1.0.1.
+
+### Task 3 - More Semantic Versioning
+
+#### v1.1.0 - Minor Release
+
+- Added GET /status as an application health check endpoint.
+- Returns HTTP 200 with {"status": "ok"}.
+- Provides a health check for Docker and Terraform deployments.
+- Preserves compatibility with existing API endpoints.
+- Verified that all 34 original tests still pass.
+- Incremented the MINOR version from v1.0.1 to v1.1.0.

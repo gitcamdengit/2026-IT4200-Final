@@ -80,6 +80,12 @@ def home():
     })
 
 
+
+@app.route("/status", methods=["GET"])
+def status():
+    return jsonify({"status": "ok"})
+
+
 @app.route("/pokemon", methods=["GET"])
 def list_pokemon():
     type_filter = request.args.get("type")
