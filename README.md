@@ -65,3 +65,12 @@ pytest
 - Merged both branches into main.
 - Resolved the resulting merge conflict by retaining both contributions.
 - Committed the resolved merge.
+
+### Task 2 - Semantic Versioning
+
+Implemented semantic versioning using MAJOR.MINOR.PATCH.
+
+- v1.0.0: Initial application baseline.
+- MAJOR: Breaking changes.
+- MINOR: Backward-compatible features.
+- PATCH: Backward-compatible bug fixes.
