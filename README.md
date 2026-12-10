@@ -49,3 +49,19 @@ pytest
 - Configured the fork and upstream Git remotes.
 - Created a Python virtual environment.
 - Installed the application dependencies.
+
+### Baseline Testing
+
+- Executed the original pytest test suite.
+- Total tests: 34
+- Passed: 32
+- Failed: 2
+- Identified secondary type filtering and case-insensitive lookup defects.
+
+### Task 1 - Merge Conflict
+
+- Created two independent branches: task1-setup and task1-testing.
+- Modified README.md independently on both branches.
+- Merged both branches into main.
+- Resolved the resulting merge conflict by retaining both contributions.
+- Committed the resolved merge.
