@@ -41,3 +41,13 @@ pytest
 | GET | `/random` | A random Pokemon |
 | GET | `/battle?first=<id>&second=<id>` | Compare two Pokemon by stat total |
 | POST | `/pokemon` | Add a Pokemon |
+
+## Final Exam Improvements
+
+### Baseline Testing
+
+- Executed the original pytest test suite.
+- Total tests: 34
+- Passed: 32
+- Failed: 2
+- Identified secondary type filtering and case-insensitive lookup defects.
