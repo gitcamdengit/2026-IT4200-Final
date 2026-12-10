@@ -287,3 +287,40 @@ Remove the infrastructure:
 
     terraform -chdir=terraform destroy
 
+
+## Final Verification Summary
+
+All ten rubric tasks have been implemented and documented.
+
+- Successfully resolved a Git merge conflict.
+- Implemented semantic versioning with three annotated tags.
+- Fixed three application defects.
+- Added a health check endpoint.
+- Expanded the test suite from 34 to 46 tests.
+- All 46 unit tests passed.
+- Implemented and enhanced GitHub Actions CI.
+- Verified six successful GitHub Actions workflow runs.
+- Successfully built and tested the Docker image.
+- Initialized and validated Terraform configuration.
+- Deployed one application and scaled to two applications.
+- Both application containers reported healthy.
+- Verified both application instances using HTTP requests.
+- Final Terraform plan confirmed no infrastructure changes required.
+
+### Deployment Environment
+
+Docker Desktop on macOS with Terraform's Docker provider.
+
+Before running Terraform on Docker Desktop, configure
+the Docker socket in the current terminal:
+
+    export DOCKER_HOST="$(docker context inspect --format '{{.Endpoints.docker.Host}}')"
+
+### Evidence
+
+- evidence/task9-deployment.txt
+- evidence/task10-deployment.txt
+- Git commit history
+- Semantic version tags
+- GitHub Actions workflow history
+
