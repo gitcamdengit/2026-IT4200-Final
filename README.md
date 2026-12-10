@@ -223,3 +223,26 @@ Verification:
 - terraform validate completed successfully.
 - terraform plan confirmed one application container to create.
 
+
+### Task 9 - Terraform Run Our App
+
+Successfully deployed one Pokemon API instance using Terraform.
+
+Deployment:
+
+    docker build -t pokemon-api:1.1.0 .
+    terraform -chdir=terraform init
+    terraform -chdir=terraform apply -auto-approve -var="instance_count=1"
+
+Verification:
+
+- Terraform successfully created one application container.
+- Container name: pokemon-terraform-1
+- Application URL: http://localhost:8001
+- GET /status returned HTTP 200.
+- GET /pokemon/25 returned Pikachu.
+- Verified Terraform-managed resources using terraform state list.
+- Verified the running container using docker ps.
+
+Deployment evidence: evidence/task9-deployment.txt
+

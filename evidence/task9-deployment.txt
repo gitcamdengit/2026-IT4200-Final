@@ -1,0 +1,18 @@
+Task 9 - Single Application Deployment
+Thu Dec 10 19:03:10 UTC 2026
+application_urls = [
+  "http://localhost:8001",
+]
+container_names = [
+  "pokemon-terraform-1",
+]
+instance_count = 1
+data.docker_image.pokemon
+docker_container.pokemon[0]
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS                    PORTS                      NAMES
+87628d564390   b509a13c1d21   "python -m flask --a…"   17 seconds ago   Up 16 seconds (healthy)   127.0.0.1:8001->8000/tcp   pokemon-terraform-1
+
+{"status":"ok"}
+
+{"attack":55,"defense":40,"evolves_to":26,"hp":35,"id":25,"name":"Pikachu","speed":90,"types":["Electric"]}
+
